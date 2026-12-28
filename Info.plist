@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key><string>local.audio-bridge</string>
+	<key>CFBundleName</key><string>Audio Bridge</string>
+	<key>CFBundleExecutable</key><string>AudioBridge</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundleIconName</key><string>AppIcon</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>14.2</string>
+	<key>LSUIElement</key><true/>
+	<key>NSMicrophoneUsageDescription</key><string>Audio Bridge sends this microphone to your other Mac while an app there is using it.</string>
+	<key>NSLocalNetworkUsageDescription</key><string>Audio Bridge connects to your other Mac on this network.</string>
+</dict>
+</plist>
